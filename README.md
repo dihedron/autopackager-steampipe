@@ -1,4 +1,4 @@
-# fpm-steapipe
+# autopackager-steampipe
 
 Produce DEBs and RPMs for steampipe.
 
